@@ -9,7 +9,7 @@
     "lint": "npx next lint"
   },
   "dependencies": {
-    "@cyntler/react-doc-viewer": "^1.14.0",
+    "@cyntler/react-doc-viewer": "^1.17.1",
     "@fortawesome/fontawesome-svg-core": "^6.5.2",
     "@ipld/car": "^2.1.0",
     "@react-icons/all-files": "^4.1.0",
