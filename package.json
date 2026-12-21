@@ -26,7 +26,7 @@
     "firebase": "^10.2.0",
     "ipfs-unixfs-importer": "^15.1.7",
     "lstat": "^1.0.0",
-    "mammoth": "^1.6.0",
+    "mammoth": "^1.12.3",
     "mime-types": "^2.1.35",
     "next": "^15.5.18",
     "node-fetch": "^2.7.0",
